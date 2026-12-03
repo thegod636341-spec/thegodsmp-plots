@@ -1,1 +1,14 @@
-
+name: TheGodSMPPlots
+version: 1.0.0
+main: com.thegodsmp.plots.PlotsPlugin
+api-version: '1.21'
+softdepend: [Vault]
+commands:
+  plot:
+    description: Your plot - home, info, upgrade
+    usage: /plot <home|info|upgrade>
+    aliases: [p, myplot]
+permissions:
+  thegodsmp.bypass:
+    description: Build anywhere
+    default: op
