@@ -1,1 +1,9 @@
-
+world: world
+spacing: 200
+start-half: 12
+step: 5
+max-half: 90
+base-cost: 500
+border-width: 3
+border-block: RED_WOOL
+ground-block: GRASS_BLOCK
